@@ -1,0 +1,12 @@
+{
+  "name": "discord-verify-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "tsx": "^4.21.0"
+  }
+}
